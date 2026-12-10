@@ -28,7 +28,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "t9SgrADAatE",
+     "title": "Selecting A Cowhorse Saddle",
+     "channel": "Galloping Video Productions",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0002",
@@ -51,7 +59,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "ILCvBTHFFPA",
+     "title": "What is Reined Cow Horse?",
+     "channel": "National Reined Cow Horse Association",
+     "fit": "good",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0003",
@@ -74,7 +90,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "C4Kf9t-24d4",
+     "title": "What is Reined Cow Horse - NRCHA interview",
+     "channel": "CowHorse TV",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0004",
@@ -97,7 +121,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "0hdBY-Cj3n4",
+     "title": "What are the Parts of a Western Horse Saddle?",
+     "channel": "Bar SZ Ranch",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0005",
@@ -120,7 +152,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "YUXY3UG0pc8",
+     "title": "Pat's Slick Fork Saddle",
+     "channel": "Pat & Deb Puckett",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0006",
@@ -148,7 +188,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "f2W7ijfrtIE",
+     "title": "How to Cinch Up with a Double Rigging",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0007",
@@ -181,7 +229,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "9wyjsBjTMY8",
+     "title": "Gary Dunshee - Horses - Important measurements for saddle trees",
+     "channel": "RanchTV at Texas A&M AgriLife Extension",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0008",
@@ -227,7 +283,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "9wyjsBjTMY8",
+     "title": "Gary Dunshee - Horses - Important measurements for saddle trees",
+     "channel": "RanchTV at Texas A&M AgriLife Extension",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0010",
@@ -352,7 +416,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "MMtyFHKnWuU",
+     "title": "Tack Tip: Measuring the Cantle of a Saddle",
+     "channel": "Big Bend Saddlery",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0015",
@@ -380,7 +452,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "5RvZInw6VMQ",
+     "title": "Western Saddle Rigging Positions Explained | Full, 7/8, 3/4 & More!",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "good",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0016",
@@ -408,7 +488,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "njPVHzD7pR4",
+     "title": "How to use a back cinch on your western saddle",
+     "channel": "Honestly Horses",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0017",
@@ -569,7 +657,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "FlP0u_51R5o",
+     "title": "How to Measure a Saddle Gullet Correctly: Industry Standard Method",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0024",
@@ -592,7 +688,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "hMicwHoDIpo",
+     "title": "Gullet size, Bar angle and Bar spread",
+     "channel": "Becky Amio",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0025",
@@ -648,7 +752,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "hMicwHoDIpo",
+     "title": "Gullet size, Bar angle and Bar spread",
+     "channel": "Becky Amio",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0027",
@@ -694,7 +806,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "ht4izu65gD4",
+     "title": "How to tell if your saddle fits | Kate Ballard, Society of Master Saddlers",
+     "channel": "SmartPak",
+     "fit": "partial",
+     "status": "approved"
+    },
+    {
+     "id": "FK_64YYfBFY",
+     "title": "How to Find the Correct Saddle Fit for Your Horse",
+     "channel": "Circle Y Saddles",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0029",
@@ -722,7 +849,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "JNHN0Ys3OqI",
+     "title": "Too wide of a saddle tree?  This creates a HUGE problem!",
+     "channel": "Saddlery Solutions",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0030",
@@ -750,7 +885,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "qtuIAGPodFo",
+     "title": "How to find your Seat Size in a Western Saddle",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0031",
@@ -773,7 +916,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "GSQ8yXjQ2MY",
+     "title": "GHN How To - How to properly measure a saddle seat size",
+     "channel": "Global Horse Network",
+     "fit": "good",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0032",
@@ -791,7 +942,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "Wq_v5yAWLT0",
+     "title": "Buying a Saddle That Fits You",
+     "channel": "Dry Creek Wrangler School",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0033",
@@ -842,7 +1001,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "5RvZInw6VMQ",
+     "title": "Western Saddle Rigging Positions Explained | Full, 7/8, 3/4 & More!",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "good",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0035",
@@ -865,7 +1032,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "ILCvBTHFFPA",
+     "title": "What is Reined Cow Horse?",
+     "channel": "National Reined Cow Horse Association",
+     "fit": "good",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0036",
@@ -911,7 +1086,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "fgcTV3XZp-M",
+     "title": "What is Herd Work?",
+     "channel": "National Reined Cow Horse Association",
+     "fit": "good",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0038",
@@ -957,7 +1140,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "FKiyTeE8P5E",
+     "title": "What is Cow Work?",
+     "channel": "National Reined Cow Horse Association",
+     "fit": "good",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0040",
@@ -980,7 +1171,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "UCVZ277Wtbc",
+     "title": "What Judges Look For In The Reined Cow Horse Boxing Class.",
+     "channel": "RCHTO",
+     "fit": "good",
+     "status": "approved"
+    },
+    {
+     "id": "w5DzEaatqfM",
+     "title": "Boxing Basics",
+     "channel": "Western Horseman",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0041",
@@ -1026,7 +1232,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "6Uvoy0dkXXM",
+     "title": "2026 NRCHA Snaffle Bit Futurity® Champion: Corey Cushing & Candy Shopp",
+     "channel": "National Reined Cow Horse Association",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0043",
@@ -1049,7 +1263,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "bB5eLL7F3hI",
+     "title": "2025 Open NRCHA Hackamore Classic Champion: Boyd Rice",
+     "channel": "National Reined Cow Horse Association",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0044",
@@ -1072,7 +1294,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "w95ne1law-4",
+     "title": "AMAZING fence run by Emily Kent & On The Reydio at 2022 NRCHA Celebration of Champions",
+     "channel": "Quarter Horse News",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0045",
@@ -1113,7 +1343,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "VxoL-axblqI",
+     "title": "Discussing Western AQHA, NRHA, and NRCHA Bit Rules",
+     "channel": "Tim Anderson Ranch and Horse Training",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0047",
@@ -1131,7 +1369,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "VxoL-axblqI",
+     "title": "Discussing Western AQHA, NRHA, and NRCHA Bit Rules",
+     "channel": "Tim Anderson Ranch and Horse Training",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0048",
@@ -1231,7 +1477,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "ly_Zx-55UFM",
+     "title": "Corey Cushing and Hott Rod — World's Greatest Horseman",
+     "channel": "Western Horseman",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0053",
@@ -1249,7 +1503,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "sK4BDqxlN20",
+     "title": "Don Murphy: History of Rein Work in Cow Horse and Reining",
+     "channel": "CowHorse TV",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0054",
@@ -1392,7 +1654,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "vpkEpoSUKmk",
+     "title": "Bridle Horse Timeline & Thoughts From The Saddle House",
+     "channel": "Bucking K Horsemanship",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0060",
@@ -1479,7 +1749,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "eAe5iZoIdhY",
+     "title": "AM Saddles for NRHA",
+     "channel": "Andreas Maschke",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0064",
@@ -1558,7 +1836,22 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "6o1AsnZwzSQ",
+     "title": "Bob's Custom Saddles — Reined Cow Horse (NRCHA)",
+     "channel": "Bob's Custom Saddles",
+     "fit": "partial",
+     "status": "approved"
+    },
+    {
+     "id": "-DNZlimlpMM",
+     "title": "Bob Avila and Bob's Custom Saddles",
+     "channel": "Bob Avila",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0067",
@@ -1581,7 +1874,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "7IuiNmTpGFY",
+     "title": "World Campion Bob Avila - Stories of Greatness",
+     "channel": "Brix Productions",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0068",
@@ -1739,7 +2040,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "1BQW0MFUhL8",
+     "title": "Reiner vs Cow Horse",
+     "channel": "Western Horseman",
+     "fit": "good",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0074",
@@ -1772,7 +2081,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "bJ_TmT4L0Xg",
+     "title": "What are the differences between reining, cutting and cow horse?",
+     "channel": "Ag-Gear",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0075",
@@ -1856,7 +2173,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "1BQW0MFUhL8",
+     "title": "Reiner vs Cow Horse",
+     "channel": "Western Horseman",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0078",
@@ -1884,7 +2209,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "5RvZInw6VMQ",
+     "title": "Western Saddle Rigging Positions Explained | Full, 7/8, 3/4 & More!",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0079",
@@ -1935,7 +2268,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "1BQW0MFUhL8",
+     "title": "Reiner vs Cow Horse",
+     "channel": "Western Horseman",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0081",
@@ -1958,7 +2299,22 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "f23O0_s-QMM",
+     "title": "Used Saddle Safety Check;  What to look for when shopping used Western & English Saddles",
+     "channel": "High Tail Tack & saddle fitting ",
+     "fit": "good",
+     "status": "approved"
+    },
+    {
+     "id": "dHeWwTUfQPk",
+     "title": "STOP! Check This Before You Buy a Used Saddle 🛑🐴",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0082",
@@ -1981,7 +2337,22 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "QXk_LVd4h6s",
+     "title": "Tack Tip: How to Check for a Broken Saddle Tree",
+     "channel": "Big Bend Saddlery",
+     "fit": "good",
+     "status": "approved"
+    },
+    {
+     "id": "W0fyQYX5LWs",
+     "title": "How to tell if your saddle has a broken tree | Kate Ballard, Society of Master Saddlers",
+     "channel": "SmartPak",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0083",
@@ -2101,7 +2472,15 @@
      "type": "external"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "dHeWwTUfQPk",
+     "title": "STOP! Check This Before You Buy a Used Saddle 🛑🐴",
+     "channel": "Saddle Up, Western Saddle & Tack Shop",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   },
   {
    "id": "COW-QA-0088",
@@ -2272,7 +2651,15 @@
      "type": "site"
     }
    ],
-   "videos": []
+   "videos": [
+    {
+     "id": "JI9ifdcNex4",
+     "title": "Buying A Used Saddle - Part 1",
+     "channel": "Dry Creek Wrangler School",
+     "fit": "partial",
+     "status": "approved"
+    }
+   ]
   }
  ]
 }
